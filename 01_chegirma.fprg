@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="01_chegirma"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Mahsulot narxiga 15 foiz chegirma"/>
+        <attribute name="saved" value="2026-12-13 23:10:00 "/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx" type="Real" array="False" size=""/>
+            <declare name="miqdor" type="Integer" array="False" size=""/>
+            <declare name="jami, chegirma, yakuniy" type="Real" array="False" size=""/>
+            <output expression="&quot;Mahsulot narxini kiriting:&quot;" newline="True"/>
+            <input variable="narx"/>
+            <output expression="&quot;Mahsulot miqdorini kiriting:&quot;" newline="True"/>
+            <input variable="miqdor"/>
+            <assign variable="jami" expression="narx * miqdor"/>
+            <assign variable="chegirma" expression="jami * 0.15"/>
+            <assign variable="yakuniy" expression="jami - chegirma"/>
+            <output expression="&quot;Chegirma: &quot; &amp; chegirma" newline="True"/>
+            <output expression="&quot;Yakuniy summa: &quot; &amp; yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
