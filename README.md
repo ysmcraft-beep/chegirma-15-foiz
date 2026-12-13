@@ -1,9 +1,5 @@
-# Mahsulot narxiga 15% chegirma
+# Mahsulot narxiga 15 foiz chegirma
 
-Mahsulot narxi va miqdoridan jami summani, 15% chegirma miqdorini hamda to‘lanadigan yakuniy summani hisoblaydi.
+Mahsulot narxi va miqdoriga qarab 15 foiz chegirma va yakuniy summani hisoblaydi.
 
-## Ishga tushirish
-
-```powershell
-py .\01_chegirma.py
-```
+Ishga tushirish: py .\01_chegirma.py
