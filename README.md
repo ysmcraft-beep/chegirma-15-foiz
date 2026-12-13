@@ -2,4 +2,5 @@
 
 Mahsulot narxi va miqdoriga qarab 15 foiz chegirma va yakuniy summani hisoblaydi.
 
-Ishga tushirish: py .\01_chegirma.py
+Python dasturini ishga tushirish: py .\01_chegirma.py
+Flowgorithm dasturida oching: 01_chegirma.fprg
